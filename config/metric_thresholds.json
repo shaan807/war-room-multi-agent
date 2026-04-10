@@ -1,0 +1,22 @@
+{
+  "crash_rate": {
+    "direction": "lower_is_better",
+    "warning": 0.08,
+    "critical": 0.12
+  },
+  "api_latency_p95": {
+    "direction": "lower_is_better",
+    "warning": 900,
+    "critical": 1100
+  },
+  "payment_failure_rate": {
+    "direction": "lower_is_better",
+    "warning": 0.05,
+    "critical": 0.08
+  },
+  "d7_retention": {
+    "direction": "higher_is_better",
+    "warning": -0.06,
+    "critical": -0.10
+  }
+}

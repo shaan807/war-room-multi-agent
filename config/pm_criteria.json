@@ -1,0 +1,6 @@
+{
+  "stability": "Crash and payment failure are within acceptable guardrails",
+  "performance": "Latency does not show sustained deterioration",
+  "customer_sentiment": "Negative feedback ratio remains manageable",
+  "retention": "No severe retention shock post-release"
+}

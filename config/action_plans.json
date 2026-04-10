@@ -1,0 +1,68 @@
+{
+  "Roll Back": [
+    {
+      "owner": "Engineering Lead",
+      "action": "Rollback feature flag to previous stable state",
+      "window": "0-2h"
+    },
+    {
+      "owner": "SRE",
+      "action": "Increase monitoring cadence and verify error recovery",
+      "window": "0-4h"
+    },
+    {
+      "owner": "Support Lead",
+      "action": "Prioritize user-impact tickets with escalation route",
+      "window": "0-24h"
+    },
+    {
+      "owner": "Product Manager",
+      "action": "Run post-incident review and relaunch criteria",
+      "window": "24-48h"
+    }
+  ],
+  "Pause": [
+    {
+      "owner": "Engineering Lead",
+      "action": "Pause rollout at current percentage",
+      "window": "0-2h"
+    },
+    {
+      "owner": "Data Analyst",
+      "action": "Validate metric anomalies by segment",
+      "window": "0-12h"
+    },
+    {
+      "owner": "Product Manager",
+      "action": "Define go/no-go checkpoint with thresholds",
+      "window": "12-24h"
+    },
+    {
+      "owner": "Marketing Lead",
+      "action": "Prepare contingency messaging for affected users",
+      "window": "24-48h"
+    }
+  ],
+  "Proceed": [
+    {
+      "owner": "Product Manager",
+      "action": "Proceed with controlled rollout expansion",
+      "window": "0-12h"
+    },
+    {
+      "owner": "Data Analyst",
+      "action": "Monitor high-risk metrics hourly",
+      "window": "0-24h"
+    },
+    {
+      "owner": "Engineering Lead",
+      "action": "Maintain on-call readiness for incident response",
+      "window": "0-24h"
+    },
+    {
+      "owner": "Marketing Lead",
+      "action": "Publish proactive value messaging and support updates",
+      "window": "24-48h"
+    }
+  ]
+}

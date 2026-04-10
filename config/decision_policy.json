@@ -1,0 +1,23 @@
+{
+  "roll_back": {
+    "min_critical_alerts": 2,
+    "critical_and_negative_ratio": {
+      "critical_alerts": 1,
+      "negative_ratio": 0.45
+    }
+  },
+  "pause": {
+    "min_warning_alerts": 2,
+    "negative_ratio": 0.35,
+    "min_risk_count": 6
+  },
+  "confidence": {
+    "base_score": 0.8,
+    "critical_penalty": 0.08,
+    "warning_penalty": 0.04,
+    "negative_ratio_penalty_multiplier": 0.4,
+    "negative_ratio_penalty_cap": 0.25,
+    "min_score": 0.1,
+    "max_score": 0.95
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "internal": "Share hourly war-room status in Slack/email with metric snapshots, risk status, and owner actions.",
+  "external": "Acknowledge issues transparently for impacted users, provide ETA windows, and publish workaround guidance."
+}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment
+.env
+
+# Generated outputs (created at runtime)
+outputs/final_decision_*.json
+outputs/report_*.html
+outputs/demo_summary_latest.json
+
+# Traces (created at runtime)
+traces/*.jsonl
+
+# Keep folder structure
+!outputs/.gitkeep
+!traces/.gitkeep

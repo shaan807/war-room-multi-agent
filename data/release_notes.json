@@ -1,0 +1,16 @@
+{
+  "feature": "Smart Checkout Flow v2",
+  "release_window": "2026-04-01 to 2026-04-08",
+  "summary": "Introduced a unified checkout with dynamic recommendations and faster payment retries.",
+  "impacted_surfaces": [
+    "checkout",
+    "payments",
+    "mobile onboarding",
+    "analytics event pipeline"
+  ],
+  "known_risks": [
+    "Payment provider timeout under high load",
+    "Potential retry loop on slow mobile networks",
+    "Event lag may temporarily misreport conversion"
+  ]
+}

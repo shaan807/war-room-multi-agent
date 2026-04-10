@@ -6,6 +6,8 @@ A production-grade multi-agent system that ingests product launch data (metrics,
 
 ## Architecture
 
+Diagram : https://tinyurl.com/263kh93h
+
 Seven specialized agents run in four execution groups with `asyncio` parallelism:
 
 ```
